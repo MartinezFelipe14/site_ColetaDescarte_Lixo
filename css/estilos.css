@@ -462,6 +462,7 @@ body {
     cursor: pointer;
     box-shadow: 0 4px 14px rgba(25, 55, 38, 0.2);
     transition: background 0.2s, transform 0.2s;
+    margin-bottom: 60px;
 }
 
 .voltar-ao-topo:hover {
@@ -473,7 +474,7 @@ body {
     display: none;
 }
 
-/* Responsividade */
+
 @media (max-width: 900px) {
     .conteudo-cabecalho {
         flex-wrap: wrap;
