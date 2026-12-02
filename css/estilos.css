@@ -462,7 +462,7 @@ body {
     cursor: pointer;
     box-shadow: 0 4px 14px rgba(25, 55, 38, 0.2);
     transition: background 0.2s, transform 0.2s;
-    margin-bottom: 60px;
+    margin-bottom: 40px;
 }
 
 .voltar-ao-topo:hover {
