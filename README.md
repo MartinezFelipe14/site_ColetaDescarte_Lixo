@@ -20,12 +20,12 @@ Este projeto tem como objetivo reunir essas orientações em um painel digital s
 
 ## 🛠️ Tecnologias Utilizadas
 
-* **HTML5:** Estruturação semântica do conteúdo.
-* **CSS3:** Estilização modularizada com CSS Grid, Flexbox, paleta temática sustentável e design responsivo.
-* **JavaScript:** Interatividade do menu mobile, observador de seções e controle de rolagem.
+* **HTML:** Estruturação semântica do conteúdo.
+* **CSS:** Estilização modularizada com CSS Grid, Flexbox, paleta temática sustentável e design responsivo.
+* **JavaScript:** Aplicação Interativa, do menu mobile e controle de rolagem.
 * **Bibliotecas Externas (CDN):**
   * [Font Awesome 6.4.0](https://fontawesome.com/) (ícones)
-  * [Google Fonts — Roboto](https://fonts.google.com/specimen/Roboto) (tipografia)
+  * [Google Fonts — Roboto](https://fonts.google.com/specimen/Roboto) (fontes)
 
 ---
 
@@ -69,6 +69,8 @@ Por ser uma aplicação front-end estática, não há necessidade de instalaçã
 Prof. Paulo Polastri - EXTENSÃO COMO METODOLOGIA DE ENSINO 1
 
 Prof. Ana Paula Giancoli - INTRODUÇÃO AO DESENVOLVIMENTO WEB
+
+**Discentes:**
 
 | Integrantes | Prontuário |
 | :--- | :--- |
