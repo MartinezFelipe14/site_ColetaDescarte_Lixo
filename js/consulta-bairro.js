@@ -4,10 +4,9 @@ const inputBusca = document.querySelector("#busca-bairro");
 const selectTipo = document.querySelector("#filtro-tipo");
 const botaoLimpar = document.querySelector("#limpar-consulta");
 const containerResultado = document.querySelector("#resultado-consulta");
-// "botões" dos bairros 
 const chipsBairro = document.querySelectorAll(".chip-bairro");
 
-// tira acentos e outras coisas que atrapalhariam a consulta
+
 function normalizarTexto(texto) {
     return texto.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim();
 }
