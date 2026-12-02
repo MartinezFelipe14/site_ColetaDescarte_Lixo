@@ -59,7 +59,9 @@ Por ser uma aplicação front-end estática, não há necessidade de instalaçã
 ## 👥 Equipe e Orientação
 
 **Orientadores:** 
+
 Prof. Paulo Polastri - EXTENSÃO COMO METODOLOGIA DE ENSINO 1
+
 Prof. Ana Paula Giancoli - INTRODUÇÃO AO DESENVOLVIMENTO WEB
 
 | Integrantes | Prontuário |
