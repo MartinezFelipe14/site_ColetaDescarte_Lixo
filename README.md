@@ -32,14 +32,20 @@ Este projeto tem como objetivo reunir essas orientações em um painel digital s
 ## 📁 Estrutura de Arquivos
 
 ```text
-├── index.html          # Estrutura principal da página
+├── index.html               # Estrutura principal da página
+├── pages/
+|   └── consulta-bairro.html # Estrutura da página da consulta  
+├── data/
+|   └── dados-bairros.json   # Dados dos Bairros
 ├── css/
-│   └── estilos.css     # Folha de estilos e regras de responsividade
+│   └── style.css            # Folha de estilos e regras de responsividade
+|   └── consulta-bairro.css  # Estilização da página de consulta
 ├── js/
-│   └── script.js       # Lógica de navegação, acessibilidade e rolagem
+│   └── script.js            # Lógica de navegação, acessibilidade e rolagem
+|   └── consulta-bairro.js   # Aplicação Interativa de consulta
 ├── images/
-│   └── favicon.png     # Ícone da aba do navegador
-└── README.md           # Documentação do projeto
+│   └── favicon.png          # Ícone da aba do navegador
+└── README.md                # Documentação do projeto
 ```
 
 ---
