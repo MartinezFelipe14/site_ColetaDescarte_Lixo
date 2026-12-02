@@ -1,0 +1,54 @@
+[
+    {
+        "bairro": "Centro",
+        "regiao": "Região Central",
+        "domiciliar": {
+            "dias": "Segunda a sábado",
+            "periodo": "Diurno e noturno (conforme trecho)"
+        },
+        "seletiva": {
+            "dias": "Terça e quinta-feira",
+            "periodo": "Manhã / tarde (conforme setorização)"
+        },
+        "orientacaoLocal": "Acondicione os resíduos em sacos resistentes e evite deixar na calçada com muita antecedência."
+    },
+    {
+        "bairro": "Taboão",
+        "regiao": "Zona Oeste / Sul",
+        "domiciliar": {
+            "dias": "Segunda, quarta e sexta-feira",
+            "periodo": "Conforme roteiro do setor"
+        },
+        "seletiva": {
+            "dias": "Quarta-feira",
+            "periodo": "Conforme roteiro vigente"
+        },
+        "orientacaoLocal": "Separe recicláveis limpos e secos (papel, plástico, vidro e metal) e confira rotas atualizadas."
+    },
+    {
+        "bairro": "Lavapés",
+        "regiao": "Região Leste",
+        "domiciliar": {
+            "dias": "Terça, quinta e sábado",
+            "periodo": "Conforme roteiro do setor"
+        },
+        "seletiva": {
+            "dias": "Quinta-feira",
+            "periodo": "Conforme roteiro vigente"
+        },
+        "orientacaoLocal": "Materiais cortantes e vidros quebrados devem ir embalados com proteção e identificação."
+    },
+    {
+        "bairro": "Jardim América",
+        "regiao": "Região Norte / Central",
+        "domiciliar": {
+            "dias": "Segunda, quarta e sexta-feira",
+            "periodo": "Conforme roteiro do setor"
+        },
+        "seletiva": {
+            "dias": "Terça-feira",
+            "periodo": "Conforme roteiro vigente"
+        },
+        "orientacaoLocal": "Resíduos volumosos, entulho de pequenas reformas ou podas devem ser levados a Ecopontos."
+    }
+]

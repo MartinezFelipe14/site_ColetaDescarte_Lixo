@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="Consulta interativa de dias, horários de coleta e orientações por bairro em Bragança Paulista."
+        name="description" />
+    <title>Consulta por Bairro | Coleta de Resíduos</title>
+    <link href="../css/estilos.css" rel="stylesheet" />
+    <link href="../css/consulta-bairro.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&amp;display=swap"
+        rel="stylesheet" />
+    <link rel="shortcut icon" href="../images/favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="cabecalho">
+        <div class="conteiner conteudo-cabecalho">
+            <a class="logotipo" href="../index.html">
+                <div class="icone icone-grande cor-verde">
+                    <i class="fa-solid fa-recycle"></i>
+                </div>
+                <div>
+                    <h1>Coleta de Resíduos</h1>
+                    <p>Bragança Paulista — SP</p>
+                </div>
+            </a>
+
+            <button aria-controls="navegacao-principal" aria-expanded="false" aria-label="Abrir menu de navegação"
+                class="botao-menu" type="button">
+                <i aria-hidden="true" class="fa-solid fa-bars"></i>
+                <span>Menu</span>
+            </button>
+
+            <nav aria-label="Navegação principal" class="navegacao" id="navegacao-principal">
+                <a href="../index.html#horarios">Horários</a>
+                <a href="../index.html#categorias">Resíduos</a>
+                <a href="../index.html#orientacoes">Orientações</a>
+                <a href="../index.html#locais">Pontos de descarte</a>
+                <a class="ativo" href="consulta-bairro.html" aria-current="page">Consulta por bairro</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="conteiner conteudo-principal">
+        <section class="destaque">
+            <div class="conteudo-destaque">
+                <span class="rotulo-destaque">APLICAÇÃO INTERATIVA</span>
+                <h2>Consulta de coleta e descarte por bairro</h2>
+                <p>
+                    Busque pelo nome do bairro ou filtre por tipo de coleta para visualizar
+                    a programação de referência, recomendações de descarte e pontos de apoio.
+                </p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="titulo-secao">
+                <span>01</span>
+                <div>
+                    <h3>Buscar bairro</h3>
+                    <p>Digite o nome do bairro ou selecione um dos exemplos rápidos abaixo.</p>
+                </div>
+            </div>
+
+            <div class="painel-consulta">
+                <form id="form-consulta" class="controles-consulta">
+                    <div class="campo-form">
+                        <label for="busca-bairro">Nome do bairro</label>
+                        <input id="busca-bairro" name="busca-bairro" type="text"
+                            placeholder="Ex.: Centro, Taboão, Lavapés, Jardim América..." autocomplete="off" />
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="filtro-tipo">Tipo de coleta</label>
+                        <select id="filtro-tipo" name="filtro-tipo">
+                            <option value="todos">Todos os serviços</option>
+                            <option value="domiciliar">Coleta domiciliar</option>
+                            <option value="seletiva">Coleta seletiva</option>
+                        </select>
+                    </div>
+
+                    <button type="button" id="limpar-consulta" class="botao-secundario">
+                        Limpar filtro
+                    </button>
+                </form>
+
+                <div class="lista-bairros-sugeridos" aria-label="Exemplos de bairros">
+                    <button type="button" class="chip-bairro" data-bairro="Centro">Centro</button>
+                    <button type="button" class="chip-bairro" data-bairro="Taboão">Taboão</button>
+                    <button type="button" class="chip-bairro" data-bairro="Lavapés">Lavapés</button>
+                    <button type="button" class="chip-bairro" data-bairro="Jardim América">Jardim América</button>
+                </div>
+
+                <div id="resultado-consulta" class="resultado-consulta" aria-live="polite"></div>
+
+                <p class="aviso-info">
+                    <i class="fa-solid fa-circle-info"></i>
+                    <span>
+                        <strong>Aviso importante:</strong> Os dados exibidos nesta demonstração servem como base
+                        de consulta e prototipagem. Como o município pode realizar ajustes de rotas e logística,
+                        confirme sempre dias e horários vigentes nos canais oficiais da Prefeitura de Bragança Paulista.
+                    </span>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="conteiner conteudo-rodape">
+            <div>
+                <h3>Coleta de Resíduos</h3>
+                <p>Bragança Paulista — São Paulo</p>
+            </div>
+            <div class="informacoes-rodape">
+            </div>
+        </div>
+    </footer>
+
+    <button aria-label="Voltar ao topo" class="voltar-ao-topo" hidden="" id="voltar-ao-topo" title="Voltar ao topo"
+        type="button">
+        <i aria-hidden="true" class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="../js/script.js"></script>
+    <script src="../js/consulta-bairro.js"></script>
+</body>
+
+</html>

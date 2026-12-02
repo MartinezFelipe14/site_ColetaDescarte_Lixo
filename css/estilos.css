@@ -435,10 +435,6 @@ body {
     line-height: 1.7;
 }
 
-.informacoes-rodape {
-    text-align: right;
-    max-width: 430px;
-}
 
 .informacoes-rodape span {
     display: block;
